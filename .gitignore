@@ -1,0 +1,21 @@
+# Build output
+dist/
+bin/
+obj/
+
+# Visual Studio / editor files
+.vs/
+*.user
+*.suo
+*.userprefs
+.idea/
+.vscode/
+
+# Local diagnostics
+selftest_result.txt
+game_pid.txt
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
